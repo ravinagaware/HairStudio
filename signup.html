@@ -1,0 +1,63 @@
+<meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hair Studio Sign In</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css?family=Kaushan+Script&family=Poppins&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/gh/cferdinandi/smooth-scroll/dist/smooth-scroll.polyfills.min.js"></script>
+<body>
+    <div id="sideNav">
+        <nav>
+            <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="feature.html">FEATURE</a></li>
+                <li><a href="service.html">SERVICES</a></li>
+                <li><a href="testmonial.html">TESTMONIALS</a></li>
+                <li><a href="meetus.html">MEET US</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <div id="menuBtn">
+        <img src="images/menu.png" id="menu">
+    </div>
+
+    <section id="sign-up-section">
+        <div class="login-container">
+            <h2>Create Your Hair Studio Account</h2>
+         
+            <form id="signupForm">
+          
+                <div class="input-group">
+                    <label for="name"><i class="fa-solid fa-user"></i> Full Name</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                </div>
+                
+                <div class="input-group">
+                    <label for="email"><i class="fa-solid fa-envelope"></i> Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="password"><i class="fa-solid fa-lock"></i> Password</label>
+                    <input type="password" id="password" name="password" placeholder="Create your password" required>
+                </div>
+
+               
+                <button type="submit" class="submit-btn">
+                    <span></span>Sign Up
+                </button>
+            </form>
+
+            <a href="signin.html" class="signin-link">Already have an account? Sign In</a>
+        </div>
+    </section>
+    
+    <div id="successModal" class="modal-overlay">
+        <div class="modal-content">
+            <i class="fa-solid fa-circle-check"></i>
+            <h3>Sign Up Successful!</h3>
+            <p>Welcome to Hair Studio! You can now sign in.</p>
+            <button class="modal-close-btn" onclick="closeModal()">Go to Sign In</button>
+        </div>
+    </div>

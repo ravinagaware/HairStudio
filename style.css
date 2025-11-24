@@ -1,0 +1,993 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+}
+
+#banner {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), #376733), url(images/banner.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 110vh;
+}
+
+.logo {
+    width: 80px;
+    position: absolute;
+    top: 4%;
+    left: 10%;
+}
+
+.banner-text {
+    text-align: center;
+    color: #37022a;
+    padding-top: 140px;
+}
+
+.banner-text h1 {
+    font-size: 130px;
+    font-family: "Kaushan Script", cursive;
+}
+
+.banner-text p {
+    font-size: 20px;
+    font-style: italic;
+    font-weight: bold;
+}
+
+.banner-btn {
+    margin: 70px auto;
+}
+
+.banner-btn a {
+    width: 150px;
+    text-decoration: none;
+    display: inline-block;
+    margin: 0 10px;
+    padding: 12px 0;
+    color: #17b405;
+    border: 0.5px solid #fff;
+    position: relative;
+    z-index: 1;
+    transition: color 0.5s;
+}
+
+.banner-btn a span {
+    width: 0%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background: #fff;
+    z-index: -1;
+    transition: 0.5s;
+}
+
+.banner-btn a:hover span {
+    width: 100%;
+}
+
+.banner-btn a:hover {
+    color: rgba(4, 87, 90, 0.482);
+}
+
+
+#sideNav
+{
+    width: auto;
+    height: auto;
+    position: fixed;
+    right: 20px;
+    top: 20px;
+    background: none;
+    z-index: 2;
+    transition: none;
+}
+
+nav ul 
+{
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li 
+{
+    list-style: none;
+    margin: 0 15px;
+}
+
+nav ul li a 
+{
+    text-decoration: none;
+    color: #398f1e;
+    font-weight: bold;
+    padding: 5px 10px;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover 
+{
+    color: #488042;
+}
+
+#menuBtn 
+{
+    display: none;
+    
+}
+
+@media screen and (max-width: 770px) 
+{
+    .banner-text h1 
+    
+    {
+        font-size: 44px;
+    }
+
+    .banner-btn a {
+        display: block;
+        margin: 20px auto;
+    }
+
+    #menuBtn 
+    {
+        display: block;
+        width: 50px;
+        height: 50px;
+        background: #488042;
+        text-align: center;
+        position: fixed;
+        right: 30px;
+        top: 20px;
+        border-radius: 3px;
+        z-index: 3;
+        cursor: pointer;
+    }
+
+    #menuBtn img 
+    {
+        width: 20px;
+        margin-top: 15px;
+    }
+
+    #sideNav 
+    {
+        width: 250px;
+        height: 100vh;
+        position: fixed;
+        right: -250px;
+        top: 0;
+        background: #488042;
+        z-index: 2;
+        transition: 0.5s;
+    }
+
+    nav ul 
+    {
+        flex-direction: column;
+        padding-top: 50px;
+    }
+
+    nav ul li 
+    {
+        margin: 30px 20px;
+    }
+
+    nav ul li a 
+    {
+        color: #37022a;
+    }
+}
+
+/*--Feature--*/
+#feature {
+    width: 100%;
+    padding: 70px 0;
+}
+
+.title-text {
+    text-align: center;
+    padding-bottom: 70px;
+}
+
+.title-text p {
+    margin: auto;
+    font-size: 25px;
+    color: #488042;
+    font-weight: bold;
+    position: relative;
+    z-index: 1;
+    display: inline-block;
+}
+
+.title-text p::after 
+{
+    content: '';
+    width: 50px;
+    height: 35px;
+    background: linear-gradient(#488042,#fff );
+    position: absolute;
+    top: -25px;
+    left: 0;
+    z-index: -1;
+    transform: rotate(10deg);
+    border-top-left-radius: 35px;
+    border-bottom-right-radius: 35px;
+}
+
+.title-text h1 
+{
+    font-size: 30px;
+}
+
+.feature-box 
+{
+    width: 80%;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    text-align: center;
+}
+
+.features 
+{
+    flex-basis: 50%;
+}
+
+.features-img 
+{
+    flex-basis: 50%;
+    margin: auto;
+}
+
+.features-img img
+{
+    width: 70%;
+    border-radius: 10px;
+}
+
+.features h1 
+{
+    text-align: left;
+    margin-bottom: 10px;
+    font-size: 30px;
+    font-weight: 100;
+    color: #376733;
+}
+
+.features-desc 
+{
+    display: flex;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.features-icon .fa-solid 
+{
+    width: 50px;
+    height: 50px;
+    font-size: 30px;
+    line-height: 50px;
+    border-radius: 8px;
+    color: #498743;
+    border: 1px solid #498743;
+}
+
+.features-text p 
+{
+    padding: 0 20px;
+    text-align: initial;
+}
+
+@media screen and (max-width:770px) 
+{
+    .title-text h1 
+    {
+        font-size: 35px;
+    }
+
+    .features 
+    {
+        flex-basis: 100%;
+    }
+
+    .features-img 
+    {
+        flex-basis: 50%;
+    }
+
+    .features-img img 
+    {
+        width: 100%;
+    }
+}
+
+/*--Service--*/
+#service 
+{
+    width: 100%;
+    padding: 70px 0;
+    background: #efedef;
+}
+
+.service-box 
+{
+    width: 80%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    margin: auto;
+}
+
+.single-service 
+{
+    flex-basis: 48%;
+    text-align: cente;
+    border-radius: 7px;
+    margin-bottom: 20px;
+    color: #fff;
+    position: relative;
+}
+
+.single-service img 
+{
+    width: 100%;
+    border-radius: 7px;
+}
+
+.overlay 
+{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    border-radius: 7px;
+    cursor: pointer;
+    background: linear-gradient(rgba(0, 0, 0, 0.5), #376733);
+    opacity: 0;
+    ;
+    transition: 1s;
+}
+
+.single-service:hover .overlay 
+{
+    opacity: 1;
+}
+
+.service-desc 
+{
+    width: 80%;
+    position: absolute;
+    bottom: 40%;
+    left: 50%;
+    transform: translateX(-50%);
+    transition: 1s;
+}
+
+hr 
+{
+    background: #fff;
+    height: 2px;
+    border: 0;
+    margin: 15px auto;
+    width: 66%;
+}
+
+.service-desc p 
+{
+    font-size: 14px;
+}
+
+.single-service:hover .service-desc 
+{
+    bottom: 40px;
+    opacity: 1;
+}
+
+@media screen and (max-width:770px) 
+{
+    .single-service 
+    {
+        flex-basis: 100%;
+        margin-bottom: 20px;
+    }
+
+    .service-desc p 
+    {
+        font-size: 12px;
+    }
+
+    hr 
+    {
+        margin: 5px auto;
+    }
+
+    .single-service:hover .service-desc 
+    {
+        bottom: 25% !important;
+    }
+}
+
+/*--Testmonial--*/
+#testmonial 
+{
+    width: 100%;
+    height: 100%;
+    padding: 80px 0;
+}
+
+.testmonial-row 
+{
+    width: 60%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+.testmonial-col 
+{
+    flex-basis: 28%;
+    padding: 10px;
+    margin-bottom: 30px;
+    border-radius: 5px;
+    box-shadow: 0 10px 20px 3px #376733;
+    cursor: pointer;
+    transition: transform .5s;
+}
+
+.testmonial-col 
+{
+    font-size: 14px;
+}
+
+.user 
+{
+    display: flex;
+    align-items: center;
+    margin: 20px 0;
+}
+
+.user img 
+{
+    width: 40px;
+    margin-right: 20px;
+    border-radius: 3px;
+}
+
+.user-info .fa-brands 
+{
+    margin-left: 10px;
+    color: #77cdf3;
+    font-size: 20px;
+}
+
+.user-info small 
+{
+    color: #498743;
+}
+
+.testmonial-col:hover 
+{
+    transform: translateY(-7px);
+}
+
+.testmonial-col p 
+{
+    font-size: 14px;
+}
+
+@media screen and (max-width:770px) 
+{
+    .testmonial-col 
+    {
+        flex-basis: 100%;
+    }
+}
+
+/*--Footer--*/
+#footer 
+{
+    padding: 100px 0 20px;
+    background: #efedef;
+    position: relative;
+}
+
+.footer-row 
+{
+    width: 80%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.footer-left,.footer-right 
+{
+    flex-basis: 45%;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+.footer-right 
+{
+    text-align: right;
+}
+
+.footer-row h1 
+{
+    font-size: 30px;
+    color: #498743;
+    margin: 10px 0;
+}
+
+.footer-row p 
+{
+    line-height: 35px;
+}
+
+.footer-left .fa-regular 
+{
+    font-size: 20px;
+    color: #498743;
+    margin: 10px;
+}
+
+.footer-right .fa,.fa-solid 
+{
+    font-size: 20px;
+    color: #498743;
+    margin: 10px;
+}
+
+.footer-img 
+{
+    max-width: 370px;
+    opacity: 0.1;
+    position: absolute;
+    left: 50%;
+    top: 35%;
+    transform: translate(-50%, -50%);
+}
+
+.social-link 
+{
+    text-align: center;
+}
+
+.social-link .fa-brands 
+{
+    height: 40px;
+    width: 40px;
+    font-size: 20px;
+    line-height: 40px;
+    border: 1px solid #498743;
+    margin: 40px 5px 0;
+    color: #498743;
+    cursor: pointer;
+    transition: .5s;
+    border-radius: 8px;
+}
+
+.social-link .fa:hover 
+{
+    background: #376733;
+    color: #fff;
+    transform: translateY(-7px);
+}
+
+.social-link p 
+{
+    font-size: 12px;
+    margin-top: 20px;
+}
+
+@media screen and (max-width:770px) 
+{
+
+    .footer-left,.footer-right 
+    {
+        flex-basis: 100%;
+        font-size: 14px;
+    }
+
+    .footer-img 
+    {
+        top: 25%;
+    }
+}
+#sign-in-section 
+{
+    background: linear-gradient(rgba(0, 0, 0, 0.7), #376733), url(images/banner.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.login-container 
+{
+    width: 100%;
+    max-width: 400px;
+    padding: 40px;
+    background: rgba(255, 255, 255, 0.95); 
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    text-align: center; 
+}
+
+.login-container h2 
+{
+    font-size: 30px;
+    color: #498743; 
+    margin-bottom: 25px;
+    font-family: "Kaushan Script", cursive;
+}
+
+.input-group 
+{
+    margin-bottom: 20px;
+    text-align: left;
+    position: relative;
+}
+
+.input-group label 
+{
+    display: block;
+    margin-bottom: 8px;
+    color: #333;
+    font-weight: 500;
+}
+
+.input-group input 
+{
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    box-sizing: border-box; 
+    font-size: 16px;
+    transition: border-color 0.3s;
+}
+
+.input-group input:focus 
+{
+    border-color: #498743;
+    outline: none;
+    box-shadow: 0 0 5px rgba(73, 135, 67, 0.5);
+}
+
+.submit-btn 
+{
+    width: 100%;
+    padding: 12px 0;
+    margin-top: 15px;
+    border: 1px solid #498743;
+    background: #498743;
+    color: #fff;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: 600;
+    transition: background 0.3s, color 0.3s;
+    position: relative;
+    overflow: hidden;
+}
+
+.submit-btn:hover 
+{
+    background: transparent;
+    color: #498743;
+}
+
+.submit-btn span 
+{
+    width: 0;
+    height: 100%;
+    background: #fff;
+    position: absolute;
+    left: 0;
+    top: 0;
+    z-index: -1;
+    transition: 0.5s;
+}
+
+.submit-btn:hover span 
+{
+    width: 100%;
+}
+
+.forgot-link, .signup-link 
+{
+    display: block;
+    margin-top: 15px;
+    font-size: 14px;
+    color: #555;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.forgot-link:hover, .signup-link:hover 
+{
+    color: #498743;
+}
+
+@media screen and (max-width: 480px) 
+{
+    .login-container 
+    {
+        padding: 30px 20px;
+        margin: 20px;
+    }
+}
+
+.modal-overlay 
+{
+   position: fixed;
+   top: 0;
+   left: 0;
+   width: 100%;
+   height: 100%;
+   background: rgba(0, 0, 0, 0.7);
+   display: none;
+   justify-content: center;
+   align-items: center;
+   z-index: 1000;
+}
+
+.modal-content 
+{
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+    max-width: 300px;
+    width: 90%;
+    text-align: center;
+    animation: fadeIn 0.3s ease-out;
+}
+
+.modal-content i 
+{
+    font-size: 40px;
+    color: #498743;
+    margin-bottom: 15px;
+}
+
+.modal-content h3 
+{
+    color: #333;
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+.modal-content p 
+{
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.modal-close-btn 
+{
+    background: #498743;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background 0.3s;
+}
+
+.modal-close-btn:hover 
+{
+    background: #376733;
+}
+
+@keyframes fadeIn 
+{
+    from { opacity: 0; transform: scale(0.9); }
+    to { opacity: 1; transform: scale(1); }
+}
+#sign-up-section 
+{
+    background: linear-gradient(rgba(0, 0, 0, 0.7), #376733), url(images/banner.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+
+.login-container 
+{
+    width: 100%;
+    max-width: 400px;
+    padding: 40px;
+    background: rgba(255, 255, 255, 0.95); /* Slightly transparent white background */
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    text-align: center;
+}
+
+.login-container h2 
+{
+    font-size: 30px;
+    color: #498743;
+    margin-bottom: 25px;
+    font-family: "Kaushan Script", cursive;
+}
+
+.input-group 
+{
+    margin-bottom: 20px;
+    text-align: left;
+    position: relative;
+}
+
+.input-group label 
+{
+    display: block;
+    margin-bottom: 8px;
+    color: #333;
+    font-weight: 500;
+}
+
+.input-group input 
+{
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    box-sizing: border-box; 
+    font-size: 16px;
+    transition: border-color 0.3s;
+}
+
+.input-group input:focus 
+{
+    border-color: #498743;
+    outline: none;
+    box-shadow: 0 0 5px rgba(73, 135, 67, 0.5);
+}
+.submit-btn 
+{
+    width: 100%;
+    padding: 12px 0;
+    margin-top: 15px;
+    border: 1px solid #498743;
+    background: #498743;
+    color: #fff;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: 600;
+    transition: background 0.3s, color 0.3s;
+    position: relative;
+    overflow: hidden;
+}
+
+.submit-btn:hover 
+{
+    background: transparent;
+    color: #498743;
+}
+
+.submit-btn span 
+{
+    width: 0;
+    height: 100%;
+    background: #fff;
+    position: absolute;
+    left: 0;
+    top: 0;
+    z-index: -1;
+    transition: 0.5s;
+}
+
+.submit-btn:hover span 
+{
+    width: 100%;
+}
+
+.signin-link 
+{
+    display: block;
+    margin-top: 15px;
+    font-size: 14px;
+    color: #555;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.signin-link:hover 
+{
+    color: #498743;
+}
+        
+@media screen and (max-width: 480px) 
+{
+    .login-container 
+    {
+        padding: 30px 20px;
+        margin: 20px;
+   }
+}
+
+.modal-overlay 
+{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    display: none; /* Hidden by default */
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal-content 
+{
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+    max-width: 300px;
+    width: 90%;
+    text-align: center;
+    animation: fadeIn 0.3s ease-out;
+}
+
+.modal-content i
+{
+    font-size: 40px;
+    color: #498743;
+    margin-bottom: 15px;
+}
+
+.modal-content h3 
+{
+    color: #333;
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+.modal-content p 
+{
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.modal-close-btn 
+{
+    background: #498743;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.modal-close-btn:hover 
+{
+    background: #376733;
+}
+
+@keyframes fadeIn 
+{
+    from { opacity: 0; transform: scale(0.9); }
+    to { opacity: 1; transform: scale(1); }
+}
